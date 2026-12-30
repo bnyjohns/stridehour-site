@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy policy · Stridehour</title>
+  <meta name="description" content="What Stridehour stores, what it sends and to whom.">
+  <link rel="icon" type="image/png" sizes="32x32" href="../icon-32.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../"><img src="../icon-48.png" width="32" height="32" alt=""> Stridehour</a>
+  </header>
+  <main>
+    <h1>Stridehour privacy policy</h1>
+    <p><em>Last updated: 30 December 2026</em></p>
+    <h2>Summary</h2>
+    <p>Stridehour has no accounts, no Stridehour server, no analytics, no advertising and no tracking. Your settings stay in your browser. To show a forecast, Stridehour asks a weather provider for the forecast at the place you chose.</p>
+    <h2>What Stridehour stores (on your device only)</h2>
+    <p>Stored with <code>chrome.storage.local</code> in your Chrome profile:</p>
+    <ul>
+      <li>Saved locations (name, region, country, coordinates rounded to about 1 km, time zone).</li>
+      <li>Preferences: units, activity, run durations, heat acclimatisation, preferred running hours, daylight-only setting, forecast length.</li>
+      <li>Recently retrieved forecasts (kept for at most 24 hours, at most 20 entries) so Stridehour works offline and avoids repeated requests.</li>
+    </ul>
+    <p>You can delete saved forecasts or reset all Stridehour data in Settings → Data and privacy. Uninstalling the extension removes all of it.</p>
+    <h2>What Stridehour sends, and to whom</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">When</th><th scope="col">Sent to</th><th scope="col">Data</th></tr></thead>
+        <tbody>
+          <tr><td>Showing a forecast</td><td>The configured weather provider (Open-Meteo by default)</td><td>Latitude and longitude rounded to about 1 km, number of forecast days, requested weather variables</td></tr>
+          <tr><td>Searching for a city</td><td>The configured location-search provider (Open-Meteo geocoding by default)</td><td>The search text and your browser language</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>These requests go directly from your browser to the provider. Like any web request they reveal your IP address to that provider, which processes it under its own privacy policy:</p>
+    <ul>
+      <li>Open-Meteo: <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a></li>
+      <li>WeatherAPI.com (if a build uses it): <a href="https://www.weatherapi.com/privacy.aspx">https://www.weatherapi.com/privacy.aspx</a></li>
+    </ul>
+    <p>Stridehour sends no cookies, no account identifiers and no referrer with these requests.</p>
+    <h2>Device location</h2>
+    <p>Stridehour asks Chrome for your device location <strong>only when you click &quot;Use my location&quot;</strong>. It reads the position once, rounds it to about 1 km, stores only the rounded value as a saved location, and uses it for forecast requests. Stridehour never reads your location in the background. Chrome shows &quot;Detect your physical location&quot; when the extension is installed, because the permission must be declared in advance.</p>
+    <h2>What Stridehour does not do</h2>
+    <ul>
+      <li>No sale or transfer of data to third parties beyond the forecast and search requests above.</li>
+      <li>No use of data for advertising, creditworthiness or lending purposes.</li>
+      <li>No collection of health, activity, browsing history, or personally identifying information.</li>
+      <li>No remote code: all code ships inside the extension package.</li>
+    </ul>
+    <h2>Changes</h2>
+    <p>Material changes to this policy will be published at this URL with a new date.</p>
+    <h2>Contact</h2>
+    <p>Stridehour is published by Boney Johns. For questions about this policy or your data, email <a href="mailto:privacy@stridehour.com">privacy@stridehour.com</a>.</p>
+  </main>
+  <footer class="site-footer">
+    <a href="../privacy/">Privacy policy</a>
+  </footer>
+</body>
+</html>
